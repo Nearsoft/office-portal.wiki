@@ -1,10 +1,3 @@
-# “Office-Portal”
-
-## By The Nearsoft Academy Interns (2016-I)  
- 
-**Hermosillo & Chihuahua, México.  April 2016**   
-
---- 
   
 ## Starting Guide for Office-Portal
   
