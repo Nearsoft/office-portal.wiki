@@ -6,17 +6,19 @@ This project is conformed by three parts:
 II. The Physical Interface. (Optional)   
 III. The Gun remote control. (Optional)  
 ***
+# Instructions
 
 ## I. The Videocall application. 
-## Instrucctions
 
 **Pre-requisites:**
 * Have Node.js (v^4.4.3) installed on the machine that runs the application.
 
+
+
 **Material Needed:**  
   
 * 2 Computers with speakers & microphone available.  
-* 2 high-resolution cameras.  
+* 2 Usb Cameras (high-resolution recommended).  
 * Internet connection on both computers.  
 
 **How to Start?**  
@@ -34,7 +36,7 @@ Once the project is downloaded you can start the service using:
 `npm start`
 
 
-**_Note: Portal-NS runs the application on your localhost, it is needed to configure your public IP address or use an application as “Ngrok” to connect Portal-NS with another machine._**
+**_Note: Portal-NS runs the application on your localhost, it is needed to configure your public IP address or use an application as “Ngrok” to share the connection URL of Office-Portal with another machine._**
 ***
 ### Usage: 
 **Once you have the App running:**  
@@ -42,5 +44,9 @@ Once the project is downloaded you can start the service using:
 ***
 
 ## II. The Physical Interface. (Optional)   (Pending)  
-***  
+
+
+
+
+
 ##III. The Gun remote control. (Optional)  (Pending)
