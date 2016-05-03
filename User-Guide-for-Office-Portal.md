@@ -35,6 +35,7 @@ Once the project is downloaded you can start the service using:
 `npm start`
 
 You can test the health of the project using:  
+
 `npm test`
   
 ### User Guide
@@ -44,8 +45,7 @@ You can test the health of the project using:
 
 The application starts automatically when two devices get connected.
 
-1) You can pause or continue the transmission with your computer keyboard using the key  
-    “R”.
+1. You can pause or continue the transmission with your computer keyboard using the “R” key.
 
 Enjoy!.
 
