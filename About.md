@@ -26,7 +26,7 @@ Office-Portal is a “permanent” streaming through the offices of Nearsoft, th
   
 **The main features of Office-Portal are the following:**  
 
-* Futuristic design to blend with the environment.   
+* Futuristic yet realistic design to blend with the environment.   
 * Easy on/off switch.  
 * Uninterrupted video and voice communication.  
 * Secure & encrypted communication.  
