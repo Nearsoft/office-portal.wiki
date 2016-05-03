@@ -32,13 +32,18 @@ Office-Portal is a “permanent” streaming through the offices of Nearsoft, th
 * Secure & encrypted communication.  
 
 ### Architecture & Design  
+
+This project is conformed by three parts:
+
+* The Videocall System.
+* The Physical Interface.
+* The Gun remote control.
   
 The design of Office-Portal is one of the main features, this system is made to resemble a realistic sci-fi portal to provide a futuristic yet very realistic experience when using it. 
   
 The system runs a webRTC application over Node.js, Socket.io and Express.js.
   
-It is recommended to use computers with good video processing, i.e. we use apple’s mac mini computers, to get the best experience.
-  
-The system uses two 1080p. Cameras for a realistic video transmission.
-  
-The system uses a Raspberry Pi v3.0 and two Arduinos configured to transmit and receive the on/off signal for starting the communication using a custom gun-like interface.
+The usage of the "Gun" remote control is optional but if you want to build it:
+This system uses a Raspberry Pi v3.0 and two Arduinos configured to transmit and receive the on/off signal for starting the communication using a custom gun-like interface.
+
+_It is recommended to use computers with good video processing, i.e. we use apple’s mac mini computers, and high resolution cameras to get the best experience._
