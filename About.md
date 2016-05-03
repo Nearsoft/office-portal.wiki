@@ -1,7 +1,7 @@
 # “Office-Portal”
 
+![alt text](https://www.switch.ch/export/sites/default/videoconf/.galleries/images/Teaser-SWITCHvideoconf.jpg "Preview")
 ## By The Nearsoft Academy Interns (2016-I)  
- 
 **Hermosillo & Chihuahua, México.  April 2016**   
 
 --- 
