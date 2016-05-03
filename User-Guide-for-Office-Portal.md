@@ -19,7 +19,7 @@ _Note: Office-Portal runs the application on your localhost, it is needed to con
   
   
 
-**How to Start?**
+**How to Start?**  
 Clone the repository of the project from github:  
 [https://github.com/Nearsoft/office-portal.git](https://github.com/Nearsoft/office-portal.git)
 
