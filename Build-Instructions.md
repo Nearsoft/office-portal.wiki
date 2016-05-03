@@ -8,8 +8,6 @@ III. The Gun remote control. (Optional)
 ***
 
 ## I. The Videocall application. 
-
-*** 
 ## Instrucctions
 
 **Pre-requisites:**
