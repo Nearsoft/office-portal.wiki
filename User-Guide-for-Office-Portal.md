@@ -47,7 +47,7 @@ The application starts automatically when two devices get connected.
 
 1. You can pause or continue the transmission with your computer keyboard using the “R” key.
 
-Enjoy!.
+Enjoy it!
 
 
 
