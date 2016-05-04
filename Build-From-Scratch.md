@@ -47,9 +47,9 @@ II. The Play/Pause Function:
 or
      
 * **b)** Press the trigger from the Gun remote control (optional). 
+  
 ***
-
-## II. The Physical Interface.  
+## II. The Physical Interface (optional).  
 
 
 Office-Portal is created with the purpose of making a video conference system but embedded as a realistic platform to enhance the talking experience in a more stimulant and realistic way. 
