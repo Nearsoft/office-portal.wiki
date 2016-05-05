@@ -107,6 +107,8 @@ Here's what you need:
 * Raspberry pi (2 or higher)
 * FM transmitter and receiver for arduino
 * 9V battery
+* A button
+* A switch
 * A toy gun
 
 First we upload [gun.ino](https://github.com/Nearsoft/office-portal/blob/master/Arduino/gun/gun.ino) into the arduino nano. Then we have to place the circuit inside the gun, basicly the circuit consist in a button and the FM transmitter.
