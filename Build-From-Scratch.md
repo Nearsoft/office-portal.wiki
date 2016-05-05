@@ -99,3 +99,25 @@ And That is how we do it.
 ***
 
 ##III. The Gun remote control. (Optional)  (Pending)
+A toy gun was used as a remote control to turn on and off the video and audio transmission to make the experience more like a game. An Arduino Nano and a FM transmitter and receiver were used in the gun to communicate the raspberry pi and the arduino.
+
+Here's what you need:
+* Arduino nano
+* Arduino (uno/nano/mega/etc...)
+* Raspberry pi (2 or higher)
+* FM transmitter and receiver for arduino
+* 9V battery
+* A toy gun
+
+First we upload [gun.ino](https://github.com/Nearsoft/office-portal/blob/master/Arduino/gun/gun.ino) into the arduino nano. Then we have to place the circuit inside the gun, basicly the circuit consist in a button and the FM transmitter.
+
+**Circuit pending**
+
+This is how it looks on the inside:
+![](blob:https%3A//mail.google.com/04dd0b95-294b-4c81-8c62-c9e60e7772e2)
+
+On the receiver side we use an arduino mega/uno/nano and upload [receptor.ino](https://github.com/Nearsoft/office-portal/blob/master/Arduino/receptor/receptor.ino). Then we just wire the circuit:
+
+![](blob:https%3A//mail.google.com/e2c97ccb-d37f-45c8-8d60-28a14510f313)
+
+The raspberry pi must run the node file [gun.js](https://github.com/Nearsoft/office-portal/blob/master/gun.js). 
