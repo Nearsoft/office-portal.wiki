@@ -111,13 +111,12 @@ Here's what you need:
 
 First we upload [gun.ino](https://github.com/Nearsoft/office-portal/blob/master/Arduino/gun/gun.ino) into the arduino nano. Then we have to place the circuit inside the gun, basicly the circuit consist in a button and the FM transmitter.
 
-**Circuit pending**
-
 This is how it looks on the inside:
-![](blob:https%3A//mail.google.com/04dd0b95-294b-4c81-8c62-c9e60e7772e2)
 
-On the receiver side we use an arduino mega/uno/nano and upload [receptor.ino](https://github.com/Nearsoft/office-portal/blob/master/Arduino/receptor/receptor.ino). Then we just wire the circuit:
+![](https://raw.githubusercontent.com/Nearsoft/office-portal/master/IMG-20160416-WA0024.jpg)
 
-![](blob:https%3A//mail.google.com/e2c97ccb-d37f-45c8-8d60-28a14510f313)
+On the receiver side we use an arduino mega/uno/nano and upload [receptor.ino](https://github.com/Nearsoft/office-portal/blob/master/Arduino/receptor/receptor.ino). Then we just wire the circuit (Add a 1k resistor between the raspberry and the base of each transistor):
+
+![](https://raw.githubusercontent.com/Nearsoft/office-portal/master/RGB_Rpi_Arduino.JPG)
 
 The raspberry pi must run the node file [gun.js](https://github.com/Nearsoft/office-portal/blob/master/gun.js). 
