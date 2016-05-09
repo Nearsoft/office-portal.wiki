@@ -20,7 +20,7 @@ This project is being developed by the interns of the Nearsoft Academy (2016-1).
 
 ### How Office-Portal works?
 
-Office-Portal is a “permanent” streaming through the offices of Nearsoft, the streaming will be sent through the Nearsoft internal infrastructure in a secure way, the streaming is broadcasted through an audiovisual communication set build as a portal. 
+Office-Portal is a “permanent” streaming through the offices of Nearsoft, the streaming will be sent through the heroku's infrastructure in a secure way, the streaming is broadcasted through an audiovisual communication set build as a portal. 
 
 ### Features of Office-Portal  
   
